@@ -1,0 +1,1 @@
+I wrote two small string hash maps in C to learn: open addressing with 7-bit tags, and array buckets like MetaCall's design. With 100k keys at -O2 on my Mac, inserts took about 4 ms vs 30 ms, and lookups 1.4 ms vs 1.7 ms. These are toy versions, not MetaCall's actual adt_set.
